@@ -7,16 +7,6 @@
  * |  \ :    ;:    ;  |
  * '   ` `--'  `--'   '
  *       by Valres.
- *
- * FRA:
- * Ce code source est la propriété exclusive de Valres.
- * Toute utilisation, reproduction, modification ou distribution de ce code
- * sans autorisation écrite explicite est strictement interdite.
- *
- * ENG:
- * This source code is the exclusive property of Valres.
- * Any use, reproduction, modification, or distribution of this code
- * without explicit written authorization is strictly prohibited.
  */
 
 declare(strict_types=1);
@@ -28,7 +18,6 @@ use pocketmine\inventory\CreativeInventory;
 use pocketmine\item\Item;
 use pocketmine\item\StringToItemParser;
 use pocketmine\world\format\io\GlobalItemDataHandlers;
-use root\core\libs\Valres\ToolBox\utils\CreativeInventoryUtils;
 
 class Overwrite {
     public function __construct() {}
@@ -82,10 +71,5 @@ class Overwrite {
             $value[$newBlock->getTypeId()] = $newBlock;
             $typeIndexProperty->setValue($runtimeBlockStateRegistry, $value);
         }
-    }
-
-    private static function assertNonEmptyId(string $id) : string{
-
-        return $id;
     }
 }
